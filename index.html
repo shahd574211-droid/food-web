@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فود إكسبرس - توصيل الطعام السريع</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>فود إكسبرس</span>
+                </div>
+                
+                <nav class="nav-menu">
+                    <a href="#home" class="nav-link active">الرئيسية</a>
+                    <a href="#restaurants" class="nav-link">المطاعم</a>
+                    <a href="#offers" class="nav-link">العروض</a>
+                    <a href="#about" class="nav-link">من نحن</a>
+                    <a href="#contact" class="nav-link">اتصل بنا</a>
+                </nav>
+
+                <div class="header-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="ابحث عن مطعم أو وجبة..." id="searchInput">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="cart-icon" id="cartIcon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </div>
+                    <button class="login-btn">تسجيل الدخول</button>
+                </div>
+
+                <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text">
+                    <h1>اطلب طعامك المفضل الآن</h1>
+                    <p>أسرع خدمة توصيل في المدينة - وجبات شهية من أفضل المطاعم</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary">اطلب الآن</button>
+                        <button class="btn btn-secondary">تصفح المطاعم</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="طعام شهي">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">لماذا نحن الأفضل؟</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>توصيل سريع</h3>
+                    <p>توصيل في أقل من 30 دقيقة</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>آمن وموثوق</h3>
+                    <p>دفع آمن وخدمة عملاء 24/7</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>جودة عالية</h3>
+                    <p>أفضل المطاعم والوجبات</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <h3>عروض حصرية</h3>
+                    <p>خصومات وعروض يومية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurants Section -->
+    <section id="restaurants" class="restaurants">
+        <div class="container">
+            <h2 class="section-title">المطاعم الشهيرة</h2>
+            
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="pizza">بيتزا</button>
+                <button class="filter-btn" data-filter="burger">برجر</button>
+                <button class="filter-btn" data-filter="arabic">عربي</button>
+                <button class="filter-btn" data-filter="dessert">حلويات</button>
+            </div>
+
+            <div class="restaurants-grid" id="restaurantsGrid">
+                <!-- Pizza Restaurant -->
+                <div class="restaurant-card" data-category="pizza">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="بيتزا إيطالية">
+                        <div class="restaurant-badge">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                        </div>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>بيتزا إيطالية</h3>
+                        <p>أفضل البيتزا الإيطالية الأصلية</p>
+                        <div class="restaurant-meta">
+                            <span><i class="fas fa-clock"></i> 25-35 دقيقة</span>
+                            <span><i class="fas fa-motorcycle"></i> 15 ريال توصيل</span>
+                        </div>
+                        <button class="view-menu-btn" onclick="showMenu('pizza-italiana')">عرض القائمة</button>
+                    </div>
+                </div>
+
+                <!-- Burger Restaurant -->
+                <div class="restaurant-card" data-category="burger">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="برجر هاوس">
+                        <div class="restaurant-badge">
+                            <i class="fas fa-star"></i>
+                            <span>4.6</span>
+                        </div>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>برجر هاوس</h3>
+                        <p>برجر طازج مع أجود المكونات</p>
+                        <div class="restaurant-meta">
+                            <span><i class="fas fa-clock"></i> 20-30 دقيقة</span>
+                            <span><i class="fas fa-motorcycle"></i> 12 ريال توصيل</span>
+                        </div>
+                        <button class="view-menu-btn" onclick="showMenu('burger-house')">عرض القائمة</button>
+                    </div>
+                </div>
+
+                <!-- Arabic Restaurant -->
+                <div class="restaurant-card" data-category="arabic">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="مطعم التراث">
+                        <div class="restaurant-badge">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                        </div>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>مطعم التراث</h3>
+                        <p>أطباق عربية أصيلة ومتنوعة</p>
+                        <div class="restaurant-meta">
+                            <span><i class="fas fa-clock"></i> 30-45 دقيقة</span>
+                            <span><i class="fas fa-motorcycle"></i> 18 ريال توصيل</span>
+                        </div>
+                        <button class="view-menu-btn" onclick="showMenu('arabic-heritage')">عرض القائمة</button>
+                    </div>
+                </div>
+
+                <!-- Dessert Restaurant -->
+                <div class="restaurant-card" data-category="dessert">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="حلويات الشام">
+                        <div class="restaurant-badge">
+                            <i class="fas fa-star"></i>
+                            <span>4.7</span>
+                        </div>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>حلويات الشام</h3>
+                        <p>أشهى الحلويات الشامية</p>
+                        <div class="restaurant-meta">
+                            <span><i class="fas fa-clock"></i> 15-25 دقيقة</span>
+                            <span><i class="fas fa-motorcycle"></i> 10 ريال توصيل</span>
+                        </div>
+                        <button class="view-menu-btn" onclick="showMenu('dessert-sham')">عرض القائمة</button>
+                    </div>
+                </div>
+
+                <!-- More restaurants -->
+                <div class="restaurant-card" data-category="pizza">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="بيتزا نابولي">
+                        <div class="restaurant-badge">
+                            <i class="fas fa-star"></i>
+                            <span>4.5</span>
+                        </div>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>بيتزا نابولي</h3>
+                        <p>نكهات إيطالية أصلية</p>
+                        <div class="restaurant-meta">
+                            <span><i class="fas fa-clock"></i> 20-35 دقيقة</span>
+                            <span><i class="fas fa-motorcycle"></i> 14 ريال توصيل</span>
+                        </div>
+                        <button class="view-menu-btn" onclick="showMenu('pizza-napoli')">عرض القائمة</button>
+                    </div>
+                </div>
+
+                <div class="restaurant-card" data-category="burger">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="ماكس برجر">
+                        <div class="restaurant-badge">
+                            <i class="fas fa-star"></i>
+                            <span>4.4</span>
+                        </div>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>ماكس برجر</h3>
+                        <p>برجر عملاق وصوص خاص</p>
+                        <div class="restaurant-meta">
+                            <span><i class="fas fa-clock"></i> 25-40 دقيقة</span>
+                            <span><i class="fas fa-motorcycle"></i> 16 ريال توصيل</span>
+                        </div>
+                        <button class="view-menu-btn" onclick="showMenu('max-burger')">عرض القائمة</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section id="offers" class="offers">
+        <div class="container">
+            <h2 class="section-title">العروض الحصرية</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="عرض بيتزا">
+                    </div>
+                    <div class="offer-content">
+                        <div class="offer-badge">خصم 50%</div>
+                        <h3>عرض البيتزا الكبيرة</h3>
+                        <p>بيتزا كبيرة + مشروب غازي + مقبلات</p>
+                        <div class="offer-price">
+                            <span class="old-price">120 ريال</span>
+                            <span class="new-price">60 ريال</span>
+                        </div>
+                        <button class="btn btn-primary">اطلب الآن</button>
+                    </div>
+                </div>
+
+                <div class="offer-card">
+                    <div class="offer-image">
+                        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="عرض برجر">
+                    </div>
+                    <div class="offer-content">
+                        <div class="offer-badge">خصم 30%</div>
+                        <h3>وجبة برجر مزدوجة</h3>
+                        <p>برجر مزدوج + بطاطس + مشروب</p>
+                        <div class="offer-price">
+                            <span class="old-price">85 ريال</span>
+                            <span class="new-price">60 ريال</span>
+                        </div>
+                        <button class="btn btn-primary">اطلب الآن</button>
+                    </div>
+                </div>
+
+                <div class="offer-card">
+                    <div class="offer-image">
+                        <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="عرض عربي">
+                    </div>
+                    <div class="offer-content">
+                        <div class="offer-badge">خصم 25%</div>
+                        <h3>وجبة عربية شاملة</h3>
+                        <p>كبسة + سلطة + شوربة + حلى</p>
+                        <div class="offer-price">
+                            <span class="old-price">95 ريال</span>
+                            <span class="new-price">71 ريال</span>
+                        </div>
+                        <button class="btn btn-primary">اطلب الآن</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>من نحن</h2>
+                    <p>فود إكسبرس هي منصة توصيل الطعام الرائدة التي تجمع أفضل المطاعم في مكان واحد. نحن ملتزمون بتقديم تجربة توصيل استثنائية مع ضمان الجودة والسرعة.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>500+</h3>
+                            <p>مطعم شريك</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>50,000+</h3>
+                            <p>طلب يومي</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>98%</h3>
+                            <p>رضا العملاء</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="فريق العمل">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>فود إكسبرس</span>
+                    </div>
+                    <p>أسرع خدمة توصيل طعام في المدينة</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#restaurants">المطاعم</a></li>
+                        <li><a href="#offers">العروض</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>خدمة العملاء</h3>
+                    <ul>
+                        <li><a href="#">مركز المساعدة</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                        <li><a href="#">الشروط والأحكام</a></li>
+                        <li><a href="#">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> 920001234</p>
+                        <p><i class="fas fa-envelope"></i> info@foodexpress.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 فود إكسبرس. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>سلة التسوق</h2>
+                <span class="close" id="closeCart">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="cartItems"></div>
+                <div class="cart-total">
+                    <h3>المجموع: <span id="cartTotal">0</span> ريال</h3>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="closeCart2">متابعة التسوق</button>
+                <button class="btn btn-primary" id="checkout">إتمام الطلب</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Menu Modal -->
+    <div id="menuModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="restaurantName"></h2>
+                <span class="close" id="closeMenu">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="menuItems"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
